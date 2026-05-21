@@ -1,0 +1,33 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.venv-hf/
+
+# Secrets
+.env
+
+# Dataset splits and model weights (large, regeneratable)
+data/
+outputs/adapters/
+outputs/metrics/
+outputs/eval/predictions_*.jsonl
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# System
+.DS_Store
+
+# Unsloth Triton kernel cache
+unsloth_compiled_cache/
+
+# Claude
+.claude/
